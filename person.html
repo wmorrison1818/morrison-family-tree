@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Family Member</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero hero-compact">
+        <a class="back-link" href="index.html">Back to tree</a>
+        <div class="hero-brand hero-brand-profile">
+          <img class="hero-crest" src="assets/morrison-crest.png" alt="Morrison family crest" />
+          <div>
+            <p class="eyebrow">Family Profile</p>
+            <h1 id="personName">Loading...</h1>
+            <p id="personSummary" class="hero-copy"></p>
+          </div>
+        </div>
+      </header>
+
+      <main id="personContent" class="person-layout" aria-live="polite"></main>
+    </div>
+
+    <script src="data/family-data.js"></script>
+    <script src="person.js"></script>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morrison Family Timeline</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero hero-title-only">
+        <div class="hero-brand">
+          <img class="hero-crest" src="assets/morrison-crest.png" alt="Morrison family crest" />
+          <h1>Morrison Family Timeline</h1>
+        </div>
+      </header>
+
+      <main>
+        <nav class="view-switch" aria-label="Family tree views">
+          <a class="view-switch-link" href="index.html">Tree</a>
+          <a class="view-switch-link is-active" href="timeline.html" aria-current="page">
+            Timeline
+          </a>
+        </nav>
+        <section class="panel timeline-panel">
+          <div class="timeline-heading">
+            <div>
+              <p class="section-label">Oldest Ancestors First</p>
+              <h2>Family Timeline</h2>
+            </div>
+          </div>
+          <form class="timeline-filters" aria-label="Timeline filters">
+            <label class="timeline-filter">
+              <span>Last name</span>
+              <details class="last-name-picker" id="lastNamePicker">
+                <summary>
+                  <span id="lastNameSummary">All last names</span>
+                </summary>
+                <div id="lastNameFilter" class="last-name-options" aria-label="Last name filters"></div>
+              </details>
+              <small id="lastNameHelp">Select one or more names, or leave blank for all.</small>
+            </label>
+            <label class="timeline-filter timeline-filter-compact">
+              <span>Birth dates</span>
+              <select id="birthDateFilter">
+                <option value="all">All people</option>
+                <option value="known">Only known birth dates</option>
+                <option value="unknown">Only unknown birth dates</option>
+              </select>
+            </label>
+            <label class="timeline-toggle">
+              <input id="historyToggle" type="checkbox" checked />
+              <span>Show U.S. history</span>
+            </label>
+          </form>
+          <div id="timelineList" class="timeline-list" aria-live="polite"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="data/family-data.js"></script>
+    <script src="timeline.js"></script>
+  </body>
+</html>

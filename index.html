@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morrison Family Tree</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero hero-title-only">
+        <div class="hero-brand">
+          <img class="hero-crest" src="assets/morrison-crest.png" alt="Morrison family crest" />
+          <h1>Morrison Family Tree</h1>
+        </div>
+      </header>
+
+      <main>
+        <nav class="view-switch" aria-label="Family tree views">
+          <a class="view-switch-link is-active" href="index.html" aria-current="page">Tree</a>
+          <a class="view-switch-link" href="timeline.html">Timeline</a>
+        </nav>
+        <section class="tree-panel tree-panel-plain">
+          <div class="tree-scroll">
+            <div id="treeCanvas" class="tree-canvas" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="data/family-data.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
